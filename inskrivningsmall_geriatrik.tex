@@ -1,0 +1,183 @@
+\documentclass[11pt, a4paper]{article}
+
+% Definierar dokumentets språk
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[swedish]{babel}
+
+% Formatering
+\usepackage[a4paper, left=1.0cm, right=1.0cm, top=1.0cm, bottom=1.0cm]{geometry} % Vissa skrivare har svårt med dessa marginaler
+\usepackage{amssymb}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usepackage[yyyymmdd]{datetime}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\chk}{$\square$}
+\newcommand{\boxspace}[1]{\vspace*{#1}}
+
+\begin{document}
+
+%  TITEL 
+\begin{center}
+    \textbf{\Large FÖRSLAG: Inskrivningsmall --- geriatrik}
+    \footnote{\footnotesize Version 2026-10-24}
+\end{center}
+\vspace{-0.2cm}
+
+% 1. PATIENTINFORMATION 
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{|X|X|X|X|}
+\hline
+\scriptsize\textbf{Namn:} & \scriptsize\textbf{Personnummer:} & \scriptsize\textbf{Avd/vårdplats:} & \scriptsize\textbf{Datum:} \\
+\boxspace{0.2cm} & & & \\
+\hline
+\end{tabularx}
+\vspace{0.2cm}
+
+% 2. ANAMNES
+\textbf{\large Anamnes} \vspace{0.2cm} \\
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{|>{\hsize=1.0\hsize}X|>{\hsize=1.0\hsize}X|}
+\hline
+\rule{0pt}{0.5cm}\footnotesize\textbf{Sökorsak:} \hrulefill
+\vspace{0.1cm}\newline
+\scriptsize \textbf{Ankomstväg:} \quad \chk~Akuten \quad \chk~Avdelning \quad \chk~Boende \quad \chk~Hemifrån
+\vspace{0.2cm}\newline
+\hrulefill
+\vspace{0.2cm}\newline
+\hrulefill
+\boxspace{0.2cm} & 
+\footnotesize\textbf{Tidigare sjukdomar/Grundsjukdomar} 
+\vspace{0.2cm}\newline
+\scriptsize \chk~HF \quad \chk~FF \quad \chk~CKD \quad \chk~HT \quad \chk~HL \quad \chk~DM2 \quad \chk~Kognitiv svikt
+\vspace{0.2cm}\newline
+\hrulefill
+\vspace{0.8cm}\newline
+\hrulefill
+\boxspace{0.2cm} \\
+\hline
+
+\footnotesize\textbf{Läkemedel \& Överkänslighet}
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Överkänslighet:} \quad \chk~Nej \quad \chk~Ja, {\hrulefill}
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Blodförtunnande:} \quad \chk~Nej \quad \chk~Ja, {\hrulefill}
+\vspace{0.2cm}\newline
+\scriptsize \textbf{LM-avstämning:} \quad \chk~Med patient \quad \chk~Med anhörig \quad \chk~Mot Pascal
+\boxspace{0.2cm} & 
+\footnotesize\textbf{Socialt \& Levnadsvanor} 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Boende:} \hrulefill 
+\vspace{0.2cm}\newline
+\scriptsize \chk~HT x \makebox[1.5cm]{\hrulefill}, \quad \chk~HSV x \makebox[1.5cm]{\hrulefill}, \quad \chk~ASIH
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Substanser:} \hrulefill 
+\boxspace{0.05cm} \\
+\hline
+\footnotesize\textbf{Nutrition, Vätska \& Elimination}
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Nutrition:} \hrulefill \quad \chk~Viktnedgång
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Vätska in:} \hrulefill 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Vätska ut:} \hrulefill \quad \chk~Njursvikt
+\vspace{0.2cm}\newline
+\scriptsize \textbf{KAD:} \quad \chk~Nej \quad \chk~Ja, in \makebox[1.2cm]{\hrulefill} \quad \chk~Kronisk \quad \chk~Suprapubisk
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Senaste elimination:} \hrulefill \quad \chk~Förstoppning \quad \chk~Diarré \quad \chk~Blod
+\boxspace{0.1cm} & 
+\footnotesize\textbf{Övriga system \& Symtom}
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Smärta (0-10):} \makebox[1.5cm]{\hrulefill} \textbf{Var:} \hrulefill 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Infektion:} \quad \chk~Feber \quad \chk~ÖLI \quad \chk~Låg UVI \quad \chk~Hög UVI \quad \chk~Annan
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Respiration:} \quad \chk~Ortopné \quad \chk~Vilodyspné \quad \chk~Hosta \quad \chk~Slem
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Cirkulation:} \quad \chk~Hjärtklappning \quad \chk~BRSM \quad \chk~Synkopé \quad \chk~Ödem
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Neurologi:} \quad \chk~Yrsel \quad \chk~Huvudvärk \quad \chk~Konfusion
+\boxspace{0.1cm} \\
+\hline
+\end{tabularx}
+\vspace{0.2cm}
+
+% 3. STATUS
+\textbf{\large Status} \vspace{0.1cm} \\
+% Separated NEWS2 table to prevent margin overflow, height reduced
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{|X|X|X|X|X|X|}
+\hline
+\multicolumn{6}{|l|}{\footnotesize\textbf{Ankomst-NEWS2} \makebox[1.5cm]{\hrulefill} \footnotesize\textbf{p}} \\
+\hline
+\scriptsize \textbf{AF/min} & \scriptsize \textbf{Temp} & \scriptsize \textbf{BT} & \scriptsize \textbf{Puls/min} & \scriptsize \textbf{SatO2} & \scriptsize \textbf{Syrgas} \\
+\hline
+\end{tabularx}
+\vspace{-1pt} % Snaps the two tables together slightly
+\begin{tabularx}{\textwidth}{|>{\hsize=1.0\hsize}X|>{\hsize=1.0\hsize}X|}
+\hline
+\footnotesize\textbf{Allmäntillstånd \& Neurologiskt} 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{AT:} \quad \chk~G\&O \quad \chk~Samtalsdyspné \quad Annat: \hrulefill 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Orienteringsgrad:} \quad \chk~Person \quad \chk~Plats \quad \chk~Datum \quad \chk~Situation 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Pupiller:} \quad \chk~Isokori \quad \chk~Anisokori \quad \chk~Ljusreflex (dir/indir) u.a.
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Armar (10s):} \quad \chk~u.a.\quad \chk~Sänkning \quad \chk~Pronation \quad \chk~Hö / \chk~Vä
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Ben (5s):} \quad \chk~u.a. \quad \chk~Sänkning \quad \chk~Hö / \chk~Vä
+\boxspace{0.3cm} & 
+\footnotesize\textbf{Hjärta \& Lungor} 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Hjärta:} \quad \chk~Taky \quad \chk~NF \quad \chk~Brady \quad \chk~RR \quad \chk~OR 
+\vspace{0.2cm}\newline
+\scriptsize Bi/blåsljud: \hrulefill 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Lungor:} \quad \chk~Vesikulärt bilat. \quad \chk~Rassel \quad \chk~Ronki \quad \chk~Dämpning
+\vspace{0.2cm}\newline
+\scriptsize Lokalisation: \hrulefill 
+\boxspace{0.5cm} \\
+\hline
+\footnotesize\textbf{Lokalstatus} 
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Buk:} \hrulefill \quad \chk~u.a.
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Mun \& svalg:} \hrulefill \quad \chk~u.a.
+\vspace{0.2cm}\newline
+\scriptsize \textbf{Lokalstatus:} \hrulefill \quad \chk~u.a.
+\boxspace{0.3cm} & 
+\footnotesize\textbf{Övrigt} 
+\vspace{0.2cm}\newline
+\scriptsize \hrulefill
+\vspace{0.2cm}\newline
+\scriptsize \hrulefill
+\vspace{0.2cm}\newline
+\scriptsize \hrulefill
+\boxspace{0.3cm} \\
+\hline
+\end{tabularx}
+\vspace{0.2cm}
+
+% 4. ÅTGÄRDER
+\textbf{\large Åtgärder} \vspace{0.1cm} \\
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{|>{\hsize=0.25\hsize}X|>{\hsize=1.75\hsize}X|}
+\hline
+\scriptsize\textbf{HLR-beslut} & \scriptsize \textbf{Ej-HLR beslut taget:} \quad \chk~Ja \quad \chk~Nej \\
+\scriptsize\textbf{Läkemedel} & \scriptsize \chk~Signera LM \quad \chk~Pausa enl. GLASSMåNAD \quad \chk~Trombosprofylax \quad \chk~Smärtlindring \quad Annat: \hrulefill \\
+\scriptsize\textbf{Kontroller} & \scriptsize NEWS x \makebox[1.5cm]{\hrulefill} \quad \chk~Får sova \quad \chk~Väckes för kontroller x \makebox[1cm]{\hrulefill} \quad \chk~Bladderscan \quad Andra: \hrulefill \\
+\scriptsize\textbf{Respiration} & \scriptsize \chk~Sat-obs \quad Målsat: \makebox[2cm]{\hrulefill} \quad Syrgas, max \makebox[1.5cm]{\hrulefill} L/min \quad \chk~Inhalationer: \hrulefill \\
+\scriptsize\textbf{Prover} & \scriptsize \chk~Inkomstprover \quad \chk~Morgonprover \quad Odling: \quad \chk~Blod \quad \chk~Urin \quad \chk~NPH (+panel) \quad \chk~Sår \quad \chk~Glukos x \makebox[1cm]{\hrulefill} \quad \chk~Kurva \\
+\scriptsize\textbf{Vätskebalans} & \scriptsize \chk~VUM \quad \chk~Måldryck: \makebox[2.5cm]{\hrulefill} \quad \chk~Maxdryck: \makebox[2.5cm]{\hrulefill} \quad \chk~IV vätska \quad \chk~Daglig vikt \\
+\scriptsize\textbf{Säkerhet \& Obs} & \scriptsize \chk~Larmmatta \quad \chk~Tät tillsyn \quad \chk~Fallrisk \quad \chk~Extravak \quad \chk~Magobs \quad \chk~Miktionsobs \quad \chk~Commotio-obs kl: \hrulefill \\
+\scriptsize\textbf{Övriga åtgärder} & \rule[-1.0cm]{0pt}{1.0cm} \\
+\hline
+\end{tabularx}
+
+\end{document}
